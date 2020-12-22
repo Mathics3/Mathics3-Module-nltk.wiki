@@ -28,25 +28,25 @@ Update `CHANGES.rst` from `ChangeLog`
 
 Todo: turn this into a script in `admin-tools`
 
-	$ [[ ! -d /tmp/gittest ]] && mkdir /tmp/gittest; pushd /tmp/gittest
-	$ pyenv local 3.7.7  # Use a version that is not the most recent
-	$ pip install -e git://github.com/Mathics3/pymathics-natlang.git#egg=pymathics-natlang
-	$ mathics
-	In[1]:= LoadModule["pymathics.natlang"]
+        $ [[ ! -d /tmp/gittest ]] && mkdir /tmp/gittest; pushd /tmp/gittest
+        $ pyenv local 3.7.7  # Use a version that is not the most recent
+        $ pip install -e git://github.com/Mathics3/pymathics-natlang.git#egg=pymathics-natlang
+        $ mathics
+        In[1]:= LoadModule["pymathics.natlang"]
         Out[1]= pymathics.natlang
         In[2]:= Pluralize["try"]
         Out[2]= tries
         In[3]:= Pluralize["color"]
-         Out[3]= colors
+        Out[3]= colors
 
 
-	$ pip uninstall pymathics.natlang
-	$ popd
+        $ pip uninstall pymathics.natlang
+        $ popd
 
 # Make packages and check
 
     $ (cd ./admin-tools && bash ./make-dist.sh)
-	$ twine check dist/pymathics-natlang-$__version__*
+        $ twine check dist/pymathics-natlang-$__version__*
 
 # Release on Github
 
@@ -58,15 +58,15 @@ Now check the *tagged* release. (Checking the untagged release was previously do
 
 Todo: turn this into a script in `admin-tools`
 
-	$ git pull # to pull down new tag
+        $ git pull # to pull down new tag
     $ pushd /tmp/gittest
-	$ pyenv local 3.7.7 # Use a version that is not the most recent
-	$ pip install -e git://github.com/mathics/Mathics.git@${__version__}#egg=mathics
-	$ mathics --version
-	$ mathics -e "1+2"
-	$ mathicsserver
-	$ pip uninstall mathics3
-	$ popd
+        $ pyenv local 3.7.7 # Use a version that is not the most recent
+        $ pip install -e git://github.com/mathics/Mathics.git@${__version__}#egg=mathics
+        $ mathics --version
+        $ mathics -e "1+2"
+        $ mathicsserver
+        $ pip uninstall mathics3
+        $ popd
 
 # Upload the release to PyPI
 
