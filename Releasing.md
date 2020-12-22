@@ -32,7 +32,7 @@ Todo: turn this into a script in `admin-tools`
 	$ pyenv local 3.7.7  # Use a version that is not the most recent
 	$ pip install -e git://github.com/Mathics3/pymathics-natlang.git#egg=pymathics-natlang
 	$ mathics
-	In[1]:= LoadModule["pymathics-natlang"]
+	In[1]:= LoadModule["pymathics.natlang"]
 	$ pip uninstall mathics3
 	$ popd
 
