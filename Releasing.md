@@ -60,11 +60,15 @@ Todo: turn this into a script in `admin-tools`
     $ git pull # to pull down new tag
     $ pushd /tmp/gittest
     $ pyenv local 3.7.7 # Use a version that is not the most recent
-    $ pip install -e git://github.com/mathics/Mathics.git@${__version__}#egg=mathics
-    $ mathics --version
-    $ mathics -e "1+2"
-    $ mathicsserver
-    $ pip uninstall mathics3
+    $ pip install -e git://github.com/Mathic3/pymathics-natlang.git@${__version__}#egg=pymathics-natlang
+    $ mathics
+
+    In[1]:= LoadModule["pymathics.natlang"]
+    Out[1]= pymathics.natlang
+    In[2]:= Pluralize["try"]
+    Out[2]= tries
+    
+    $ pip uninstall pymathics-natlang
     $ popd
 
 # Upload the release to PyPI
