@@ -8,7 +8,6 @@ On mathics3/pymathics-natlang master branch. For each release candidate:
 
 update `__version__` in `mathics/version.py`
 
-
     $ source pymathics/natlang/version.py # to set in POSIX shell
     $ echo $__version__
     $ git commit -m"Get ready for release $__version__" .
@@ -38,7 +37,7 @@ Todo: turn this into a script in `admin-tools`
     Out[2]= tries
     In[3]:= Pluralize["color"]
     Out[3]= colors
-
+    In[4]= <Ctrl-D>
 
     $ pip uninstall pymathics.natlang
     $ popd
@@ -74,7 +73,6 @@ Upload it to PyPI with twine
 ```bash
 $ twine upload dist/pymathics-natlang-${__version__}*
 ```
-
 
 # Post-Release
 
