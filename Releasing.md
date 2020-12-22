@@ -33,7 +33,14 @@ Todo: turn this into a script in `admin-tools`
 	$ pip install -e git://github.com/Mathics3/pymathics-natlang.git#egg=pymathics-natlang
 	$ mathics
 	In[1]:= LoadModule["pymathics.natlang"]
-	$ pip uninstall mathics3
+        Out[1]= pymathics.natlang
+        In[2]:= Pluralize["try"]
+        Out[2]= tries
+        In[3]:= Pluralize["color"]
+         Out[3]= colors
+
+
+	$ pip uninstall pymathics.natlang
 	$ popd
 
 # Make packages and check
