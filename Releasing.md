@@ -2,11 +2,11 @@
 
     $ git pull
 
-# Change version in mathics/version.py
+# Change version in pymathics-natlang/version.py
 
-On mathics3/pymathics-natlang master branch. For each release candidate:
+On Mathics3/pymathics-natlang master branch. For each release candidate:
 
-update `__version__` in `mathics/version.py`
+update `__version__` in `pymathics/natlang/version.py`
 
     $ source pymathics/natlang/version.py # to set in POSIX shell
     $ echo $__version__
@@ -67,7 +67,7 @@ Todo: turn this into a script in `admin-tools`
     Out[1]= pymathics.natlang
     In[2]:= Pluralize["try"]
     Out[2]= tries
-    
+
     $ pip uninstall pymathics-natlang
     $ popd
 
