@@ -44,7 +44,7 @@ Todo: turn this into a script in `admin-tools`
 
 # Make packages and check
 
-    $ ./admin-tools && bash ./make-dist.sh
+    $ ./admin-tools/make-dist.sh
     $ twine check dist/pymathics-natlang-$__version__*
 
 # Release on Github
