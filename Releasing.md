@@ -28,8 +28,8 @@ Update `CHANGES.rst` from `ChangeLog`
 Todo: turn this into a script in `admin-tools`
 
     $ [[ ! -d /tmp/gittest ]] && mkdir /tmp/gittest; pushd /tmp/gittest
-    $ pyenv local 3.7.7  # Use a version that is not the most recent
-    $ pip install -e git://github.com/Mathics3/pymathics-natlang.git#egg=pymathics-natlang
+    $ pyenv local pyston-2.3.3  # Use a version that is not the most recent
+    $ pip install -e git+https://github.com/Mathics3/pymathics-natlang.git#egg=pymathics-natlang
     $ mathics
     In[1]:= LoadModule["pymathics.natlang"]
     Out[1]= pymathics.natlang
@@ -60,7 +60,7 @@ Todo: turn this into a script in `admin-tools`
     $ git pull # to pull down new tag
     $ pushd /tmp/gittest
     $ pyenv local 3.7.7 # Use a version that is not the most recent
-    $ pip install -e git://github.com/Mathics3/pymathics-natlang.git@${__version__}#egg=pymathics-natlang
+    $ pip install -e git+https://github.com/Mathics3/pymathics-natlang.git@${__version__}#egg=pymathics-natlang
     $ mathics
 
     In[1]:= LoadModule["pymathics.natlang"]
