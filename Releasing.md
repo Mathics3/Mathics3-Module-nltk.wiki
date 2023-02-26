@@ -2,7 +2,7 @@
 
     $ git pull
 
-# Change version in pymathics-natlang/version.py
+# Change version in pymathics-natlang/pymathics/natlang/version.py
 
 On Mathics3/pymathics-natlang master branch. For each release candidate:
 
@@ -10,6 +10,10 @@ update `__version__` in `pymathics/natlang/version.py`
 
     $ source pymathics/natlang/version.py # to set in POSIX shell
     $ echo $__version__
+
+# Make release branch:
+
+    $ git checkout -b release-$__version__
     $ git commit -m"Get ready for release $__version__" .
 
 
@@ -23,12 +27,15 @@ Update `CHANGES.rst` from `ChangeLog`
     $ git commit --amend .
     $ git push   # get CI testing going early
 
-# Check package from github
+# Check package from github, then...
+
+    $ get checkout master
+	$ git pull origin HEAD
 
 Todo: turn this into a script in `admin-tools`
 
     $ [[ ! -d /tmp/gittest ]] && mkdir /tmp/gittest; pushd /tmp/gittest
-    $ pyenv local pyston-2.3.3  # Use a version that is not the most recent
+    $ pyenv local pyston-2.3.4  # Use a version that is not the most recent
     $ pip install -e git+https://github.com/Mathics3/pymathics-natlang.git#egg=pymathics-natlang
     $ mathics
     In[1]:= LoadModule["pymathics.natlang"]
