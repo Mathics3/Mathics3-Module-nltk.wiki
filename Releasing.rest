@@ -19,7 +19,7 @@ Create a new branch
 .. code::
 
     $ git checkout -b release-$__version__
-    $ git commit -m"Get ready for release $__version__".
+    $ git commit -m"Get ready for release $__version__" .
 
 Workflows update?
 =================
