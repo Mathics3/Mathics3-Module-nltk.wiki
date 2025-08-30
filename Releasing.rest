@@ -19,13 +19,12 @@ Create a new branch
 .. code::
 
     $ git checkout -b release-$__version__
-    $ git commit -m"Get ready for release $__version__" .
+    $ git commit -m"Get ready for release $__version__".
 
 Workflows update?
 =================
 
-Check ``.github/workflows/*.yml`` to make see if we are using
-github versions for testing. If so adjust.
+Check ``.github/workflows/*.yml`` to see if we are using GitHub versions for testing. If so, adjust.
 
 
 Update Changes
@@ -34,6 +33,16 @@ Update Changes
 .. code:: bash
 
     $ make ChangeLog
+    $ codespell ChangeLog
+
+
+If there are errors, fix the errors and:
+
+.. code:: bash
+
+    $ mv -v ChangeLog ChangeLog.spell-corrected
+    $ mv -v ChangeLog.orig ChangeLog
+    $ diff -u ChangeLog ChangeLog.spell-corrected > ChangeLog-spell-corrected.diff
 
 Update ``NEWS.md`` from ``ChangeLog``
 
@@ -53,7 +62,7 @@ Check Python versions
 Merge release
 =============
 
-Go to github and merge release into master.
+Go to GitHub and merge the release into the master branch.
 
 Then...
 .. code::
@@ -62,9 +71,11 @@ Then...
     $ git checkout master
     $ git pull
 
+If we are tracking an API change, check `.github/workflows` to see if we can use PyPI packages instead of GitHub repositories.
 
-Check package from github
-=========================
+
+Check the package from GitHub.
+==============================
 
 TODO: turn this into a script in ``admin-tools``
 
@@ -85,9 +96,9 @@ Make packages and check
     $ bash ./admin-tools/make-dist.sh
     $ twine check dist/*-$__version__*
 
-Go over what is in dist and remove unnecessary files in ``dist``.
+Go over what is in the ``dist`` directory, and remove unnecessary files in ``dist``.
 
-Release on Github
+Release on GitHub
 =================
 
 Go to https://github.com/Mathics3/pymathics-natlang/releases/new
@@ -102,14 +113,14 @@ TODO: turn this into a script in ``admin-tools``
 
 .. code:: bash
 
-    $ git pull # to pull down new tag
+    $ git pull # to pull down the new tag
     $ pushd /tmp/gittest
     $ pip install -e git+https://github.com/Mathics3/${PACKAGE}.git@${__version__}#egg=${PACKAGE}[full]
     $ mathics -e 'LoadModule["pymathics.natlang"]; Pluralize["try"]'
     $ pip uninstall ${PACKAGE}
     $ popd
 
-Upload the release to PyPI
+Upload the release to PyPI.
 ==========================
 
 Upload it to PyPI with ``twine``:
@@ -130,4 +141,4 @@ Move dist files to save
 Post-Release
 ============
 
-    Add 1 to release number of version in ``${PACKAGE}/version.py``; also append "dev0".
+    Add 1 to the release number of the version in ``${PACKAGE}/version.py``; also append "dev0".
