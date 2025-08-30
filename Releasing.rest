@@ -7,7 +7,7 @@ Making a Mathics3 Natural-Language Module Release
 
 .. code::
 
-    $ PACKAGE="pymathics-natlang"
+    $ PACKAGE="Mathics3-natlang"
     $ root_dir="pymathics/natlang"
     # Edit ${root_dir}/version.py
     $ source ${root_dir}/version.py # to set in POSIX shell
