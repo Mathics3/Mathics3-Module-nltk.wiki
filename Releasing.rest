@@ -89,7 +89,7 @@ TODO: turn this into a script in ``admin-tools``
     $ [[ ! -d /tmp/gittest ]] && mkdir /tmp/gittest; pushd /tmp/gittest
     $ pyenv local 3.12.10 # Use a version that is not the most recent
     $ pip install -e git+https://github.com/Mathics3/${PACKAGE}.git#egg=${PACKAGE}[full]
-    $ mathics -e 'LoadModule["pymathics.natlang"]; Pluralize["try"]'
+    $ mathics -c 'LoadModule["pymathics.natlang"]; Pluralize["try"]'
     $ pip uninstall ${PACKAGE}
     $ popd
 
@@ -121,7 +121,7 @@ TODO: turn this into a script in ``admin-tools``
     $ git pull # to pull down the new tag
     $ pushd /tmp/gittest
     $ pip install -e git+https://github.com/Mathics3/${PACKAGE}.git@${__version__}#egg=${PACKAGE}[full]
-    $ mathics -e 'LoadModule["pymathics.natlang"]; Pluralize["try"]'
+    $ mathics -c 'LoadModule["pymathics.natlang"]; Pluralize["try"]'
     $ pip uninstall ${PACKAGE}
     $ popd
 
