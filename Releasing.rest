@@ -7,7 +7,7 @@ Making a Mathics3 Natural-Language Module Release
 
 .. code::
 
-    $ PACKAGE="Mathics3-natlang"
+    $ PACKAGE="Mathics3-Module-nltk"
     $ root_dir="pymathics/natlang"
     # Edit ${root_dir}/version.py
     $ source ${root_dir}/version.py # to set in POSIX shell
@@ -101,7 +101,7 @@ Go over what is in the ``dist`` directory, and remove unnecessary files in ``dis
 Release on GitHub
 =================
 
-Go to https://github.com/Mathics3/pymathics-natlang/releases/new
+Go to https://github.com/Mathics3/Mathics3-Module-nltk/releases/new
 
 https://cloudconvert.com/rst-to-md can be used to change the CHANGES.rst
 section to markdown.
