@@ -87,7 +87,7 @@ TODO: turn this into a script in ``admin-tools``
 .. code::
 
     $ [[ ! -d /tmp/gittest ]] && mkdir /tmp/gittest; pushd /tmp/gittest
-    $ pyenv local 3.9.18 # Use a version that is not the most recent
+    $ pyenv local 3.12.10 # Use a version that is not the most recent
     $ pip install -e git+https://github.com/Mathics3/${PACKAGE}.git#egg=${PACKAGE}[full]
     $ mathics -e 'LoadModule["pymathics.natlang"]; Pluralize["try"]'
     $ pip uninstall ${PACKAGE}
