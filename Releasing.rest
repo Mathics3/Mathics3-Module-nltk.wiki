@@ -48,7 +48,7 @@ If there are errors, fix the errors and:
     $ mv -v ChangeLog.orig ChangeLog
     $ diff -u ChangeLog ChangeLog.spell-corrected > ChangeLog-spell-corrected.diff
 
-Update ``NEWS.md`` from ``ChangeLog``
+Update ``CHANGES.rst`` from ``ChangeLog``
 
 ::
 
