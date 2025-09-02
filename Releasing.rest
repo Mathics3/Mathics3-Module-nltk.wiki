@@ -69,6 +69,7 @@ Merge release
 Go to GitHub and merge the release into the master branch.
 
 Then...
+
 .. code::
 ::
 
