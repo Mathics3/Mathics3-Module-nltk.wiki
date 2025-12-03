@@ -38,6 +38,10 @@ Update Changes
 
     $ make ChangeLog
     $ codespell ChangeLog
+    # Fix errors and rename to ChangeLog.spell-corrected
+    $ mv -v ChangeLog.orig ChangeLog
+    $ diff -u ChangeLog ChangeLog.spell-corrected > ChangeLog-spell-corrected.diff
+
 
 
 If there are errors, fix the errors and:
